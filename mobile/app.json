@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "ThingsTeller",
+    "slug": "thingsteller",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios"],
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#F4F3EF",
+    "ios": {
+      "bundleIdentifier": "com.sohamkhidbide.thingsteller",
+      "supportsTablet": true,
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "com.sohamkhidbide.thingsteller",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#191A18"
+      }
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "ThingsTeller uses your camera to identify objects you choose to scan." }],
+      ["expo-image-picker", { "photosPermission": "ThingsTeller uses photos you choose to identify objects." }],
+      "@react-native-firebase/app",
+      "@react-native-firebase/app-check"
+    ]
+  }
+}
