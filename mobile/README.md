@@ -11,7 +11,7 @@ Android and iOS apps are registered in the Firebase project used by the web vers
 
 These files are excluded from Git. Production App Check still needs Play Integrity registration for Android (including the signing certificate fingerprint and Play Integrity terms) and Apple App Attest registration for iOS. In development builds, the app uses App Check's debug provider; register the debug token shown in the device logs before using AI Logic.
 
-Email/Password sign-in and Firebase AI Logic are enabled. `App.js` uses the stable `gemini-3.8-flash` model. The project is currently on the Spark plan, so phone SMS sign-in and the member PIN callable are intentionally disabled in this app. Phone verification requires linked billing; member PIN sign-in requires billing, the Cloud Functions API, and a server-side hash secret. The same `PHONE_AUTH_ENABLED` and `MEMBER_PIN_ENABLED` switches in `App.js` must be turned on only after those services are configured.
+Email/password sign-in and Firebase AI Logic are enabled. `App.js` uses the `gemini-3.8-flash` model. The app supports email/password registration, sign-in, and password reset. Phone SMS and member PIN sign-in are not part of ThingsTeller, so there are no paid sign-in switches to configure.
 
 ## Prepare the project
 
